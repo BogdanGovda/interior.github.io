@@ -1,0 +1,15 @@
+<svg viewBox="0 0 24.7742 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.774170" height="24.000000" fill="none" customFrame="url(#clipPath_0)">
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="24.774193" height="24.000000" x="0.000000" y="0.000000" rx="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_1">
+			<rect width="4.645161" height="8.516129" x="10.064453" y="7.742188" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Frame 1734" width="23.774193" height="23.000000" x="0.500000" y="0.500000" rx="11.500000" stroke="rgb(255,255,255)" stroke-opacity="0.319999993" stroke-width="1" />
+	<g id="Frame 1733" customFrame="url(#clipPath_1)">
+		<rect id="Frame 1733" width="4.645161" height="8.516129" x="10.064453" y="7.742188" />
+		<path id="Vector" d="M14.7096 7.80636L14.7096 9.1539L13.8712 9.1539C13.2062 9.1539 13.0809 9.45641 13.0809 9.88726L13.0809 10.859L14.6614 10.859L14.4494 12.3715L13.0809 12.3715L13.0809 16.2583L11.4329 16.2583L11.4329 12.3715L10.0645 12.3715L10.0645 10.859L11.4329 10.859L11.4329 9.74059C11.4329 8.44805 12.2714 7.74219 13.4857 7.74219C14.0639 7.74219 14.5651 7.77886 14.7096 7.80636Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+	</g>
+</svg>

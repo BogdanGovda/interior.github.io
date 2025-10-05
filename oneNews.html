@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&_v=20251005175441" rel="stylesheet"> -->
+<!-- <link rel="preload" as="image" href="@@imagePreload" fetchpriority="high"> -->
+
+   <link rel="preload" href="css/oneNews.min.css?_v=20251005175441" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript>
+       <link  rel="stylesheet" href="css/oneNews.min.css?_v=20251005175441">
+   </noscript>
+
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251005175441" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251005175441">
+</noscript>
+
+    <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Main</title>
+</head>
+<body>
+    <header class="header header--black">
+    <div class="header__logo">
+       <a href="index.html">LOGO</a> 
+    </div>
+    <div class="header__close">
+        <svg viewBox="0 0 38.1836 38.1837" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38.183594" height="38.183716" fill="none" customFrame="#000000">
+            <g id="Group">
+                <rect id="Rectangle 2" width="1.000000" height="27.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,9.89954)" />
+                <rect id="Rectangle 2.1" width="27.000000" height="1.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,28.2843)" />
+            </g>
+        </svg>
+
+    </div>
+    <div class="header__burger">
+        <span>
+            <svg width="28" height="8" viewBox="0 0 28 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="28" height="1" fill="white"/>
+                <rect y="7" width="28" height="1" fill="white"/>
+            </svg>
+        </span>
+        <span>Menu</span>
+    </div>
+    <div class="header__burger-menu">
+        <div class="menu__burger">
+            <a href="index.html" class="menu__item">Home</a>
+            <a href="projects.html" class="menu__item">Projects</a>
+            <a href="about.html" class="menu__item">About us</a>
+            <a href="news.html" class="menu__item">Blog</a>
+            <a href="contact.html" class="menu__item">Contacts</a>
+        </div>
+        <div class="menu__footer">
+            <div class="menu__subtext">
+                <span>Fb</span>
+                <span>In</span>
+                <span>Be</span>
+            </div>
+            <div class="menu__country">
+               <button class="menu__country-btn">
+                <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="10.000000" height="10.000000" fill="none">
+                    <rect id="maps-and-flags" width="10.000000" height="10.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+                    <g id="Group">
+                        <g id="Group">
+                            <path id="Vector" d="M5.00053 0C3.00355 0 1.37891 1.62465 1.37891 3.6216C1.37891 6.09988 4.6199 9.73814 4.75789 9.89182C4.8875 10.0362 5.11379 10.0359 5.24316 9.89182C5.38115 9.73814 8.62215 6.09988 8.62215 3.6216C8.62211 1.62465 6.99748 0 5.00053 0ZM5.00053 5.44373C3.9958 5.44373 3.17842 4.62633 3.17842 3.6216C3.17842 2.61688 3.99582 1.79949 5.00053 1.79949C6.00523 1.79949 6.82262 2.61689 6.82262 3.62162C6.82262 4.62635 6.00523 5.44373 5.00053 5.44373Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                        </g>
+                    </g>
+                </svg>
+                <span>Berlin</span>
+                <svg viewBox="0 0 7.99023 4.98486" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="7.990234" height="4.984863" fill="none" customFrame="#000000">
+                    <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill="rgb(215.985,215.985,215.985)" fill-opacity="0" fill-rule="nonzero" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
+                    <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill-rule="nonzero" stroke="rgb(255,255,255)" stroke-width="1.39999998" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
+                </svg>
+
+               </button>
+            </div>
+            <div class="menu__contacts">
+                <a href="tel:+380935705222">+380935705222</a>
+                <a href="mail:info@hi-light.pl">info@hi-light.pl</a>
+            </div>
+        </div>
+    </div>
+    <nav class="header__menu menu">
+        <a href="projects.html" class="menu__item">Projects</a>
+        <a href="about.html" class="menu__item">About us</a>
+        <a href="news.html" class="menu__item">Blog</a>
+        <a href="contact.html" class="menu__item">Contacts</a>
+    </nav>
+    <div class="header__last">
+        <div class="header__language">
+            En
+        </div>
+        <button id="request" class="header__btn">Send Request</button>
+        <div class="pop-up__close">
+        <svg viewBox="0 0 38.1836 38.1837" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38.183594" height="38.183716" fill="none" customFrame="#000000">
+            <g id="Group">
+                <rect id="Rectangle 2" width="1.000000" height="27.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,9.89954)" />
+                <rect id="Rectangle 2.1" width="27.000000" height="1.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,28.2843)" />
+            </g>
+        </svg>
+
+        </div>
+        <div class="done__close">
+        <svg viewBox="0 0 38.1836 38.1837" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38.183594" height="38.183716" fill="none" customFrame="#000000">
+            <g id="Group">
+                <rect id="Rectangle 2" width="1.000000" height="27.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,9.89954)" />
+                <rect id="Rectangle 2.1" width="27.000000" height="1.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" transform="matrix(0.707107,-0.707107,0.707107,0.707107,9.19238,28.2843)" />
+            </g>
+        </svg>
+
+        </div>
+    </div>
+    <div class="pop-up">
+  
+        <div class="pop-up__close"></div>
+        <div class="pop-up__container">
+            <form class="pop-up__content">
+                <div class="pop-up__form">
+                    <div class="pop-up__title">
+                        Calculate the cost of work
+                    </div>
+                    <div class="pop-up__info">
+                        <input required="required" type="text" id="name" placeholder="Name" >
+                        <input type="text" id="lastName" placeholder="Last name" >
+                        <input type="text" id="phone" placeholder="Phone" >
+                        <input type="text" id="yourCity" placeholder="Your city" >
+                        <input type="text" id="email" placeholder="Email" >
+                        <input type="text" id="propertyType" placeholder="Property type" >
+                        <textarea name="comment" id="comment" placeholder="Your comment"></textarea>
+                    </div>
+                </div>
+                <div class="pop-up__send">
+                    <div class="pop-up__subtitle">
+                        Area (m2)
+                    </div>
+                    <div class="pop-up__area">
+                        <span>
+                            <label for="area1">to 50</label>
+                            <input type="radio" name="area" id="area1">
+                        </span>
+                        <span>
+                            <label for="area2">50-150</label>
+                            <input type="radio" name="area" id="area2">
+                        </span>
+                         <span>
+                            <label for="area3">150-250</label>
+                            <input type="radio" name="area" id="area3">
+                        </span>
+                         <span>
+                            <label for="area4">250-400</label>
+                            <input type="radio" name="area" id="area4">
+                        </span>
+                         <span>
+                            <label for="area5">400-600</label>
+                            <input type="radio" name="area" id="area5">
+                        </span>
+                         <span>
+                            <label for="area6">600-800</label>
+                            <input type="radio" name="area" id="area6">
+                        </span>
+                         <span>
+                            <label for="area7">800-1000</label>
+                            <input type="radio" name="area" id="area7">
+                        </span>
+                         <span>
+                            <label for="area8">1000+</label>
+                            <input type="radio" name="area" id="area8">
+                        </span>
+                    
+                    </div>
+                    <div class="pop-up__area pop-up__area-mobile ">
+                        <div class="pop-up__area-top">
+                            <span>
+                                <label for="area1">to 50</label>
+                                <input type="radio" name="area" id="area1">
+                            </span>
+                            <span>
+                                <label for="area2">50-150</label>
+                                <input type="radio" name="area" id="area2">
+                            </span>
+                             <span>
+                                <label for="area3">150-250</label>
+                                <input type="radio" name="area" id="area3">
+                            </span>
+                             <span>
+                                <label for="area4">250-400</label>
+                                <input type="radio" name="area" id="area4">
+                            </span>
+                             
+                        </div>
+                        <div class="pop-up__area-down">
+                            <span>
+                                <label for="area5">400-600</label>
+                                <input type="radio" name="area" id="area5">
+                            </span>
+                             <span>
+                                <label for="area6">600-800</label>
+                                <input type="radio" name="area" id="area6">
+                            </span>
+                             <span>
+                                <label for="area7">800-1000</label>
+                                <input type="radio" name="area" id="area7">
+                            </span>
+                             <span>
+                                <label for="area8">1000+</label>
+                                <input type="radio" name="area" id="area8">
+                            </span>
+                        </div>
+                    
+                    </div>
+                    <div class="pop-up__btn">
+                        <input id="file" type="file" name="file">
+                        <div class="pop-up__more">
+                            <p>Attach your file</p>
+                            <span>File size not more than 10 MB</span>
+                        </div>
+                        <button type="submit" id="submit">Send Request</button>
+                    </div>
+                </div>
+            </form>
+            <div class="pop-up__done">
+                <div class="pop-up__thank">
+                    Thank you for your message!
+                </div>
+                <div class="pop-up__description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam ullamcorper eu mauris vitae posuere. Ut at luctus ligula. Nunc ante felis, aliquam eu enim sed, ornare pretium velit.
+                </div>
+                <button id="more">Send again</button>
+            </div>
+        </div>
+    
+
+</div>
+</header> 
+
+    <main>
+        <section class="head">
+            <div class="head__wrapper">
+                <div class="head__text">
+                    <div class="head__title">
+                        Antrax IT - Italian factory for the production
+                    </div>
+                    <p class="head__description" loading="lazy">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vel gravida urna. Donec blandit sapien eu diam ullamcorper euismod. Nam tempus pellentesque ligula ut aliquam. Donec et ipsum nec quam posuere maximus eu in erat. Duis laoreet finibus consectetur. Nullam pulvinar ex sit amet leo gravida, sed mattis enim vehicula. Duis purus nisl, consectetur ut est non, placerat eleifend turpis. Duis auctor suscipit arcu. Aenean leo est, rutrum a eleifend eget, tempor nec urna. Proin finibus lobortis arcu dictum convallis. Ut fermentum eu magna vel laoreet. In lacus augue, malesuada id elit sit amet, 
+    varius imperdiet ex. Nullam blandit lobortis posuere.
+                    </p>
+                </div>
+                <div class="social">
+                    <div class="social__title">
+                        Share:
+                    </div>
+                    <div class="social__list">
+                        <div class="social__item">
+                            <a href="#"><svg viewBox="0 0 24.7742 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.774200" height="24.000000" fill="none" customFrame="url(#clipPath_0)">
+                                <defs>
+                                    <clipPath id="clipPath_0">
+                                        <rect width="24.774193" height="24.000000" x="0.000000" y="0.000000" rx="12.000000" fill="rgb(255,255,255)" />
+                                    </clipPath>
+                                    <clipPath id="clipPath_1">
+                                        <rect width="4.645161" height="8.516129" x="10.064575" y="7.742188" fill="rgb(255,255,255)" />
+                                    </clipPath>
+                                </defs>
+                                <rect id="Frame 1734" width="24.774193" height="24.000000" x="0.000000" y="0.000000" rx="12.000000" fill="rgb(63,92,149)" />
+                                <g id="Frame 1733" customFrame="url(#clipPath_1)">
+                                    <rect id="Frame 1733" width="4.645161" height="8.516129" x="10.064575" y="7.742188" />
+                                    <path id="Vector" d="M14.7097 7.80636L14.7097 9.1539L13.8713 9.1539C13.2063 9.1539 13.081 9.45641 13.081 9.88726L13.081 10.859L14.6615 10.859L14.4495 12.3715L13.081 12.3715L13.081 16.2583L11.4331 16.2583L11.4331 12.3715L10.0646 12.3715L10.0646 10.859L11.4331 10.859L11.4331 9.74059C11.4331 8.44805 12.2715 7.74219 13.4858 7.74219C14.064 7.74219 14.5652 7.77886 14.7097 7.80636Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                </g>
+                            </svg>
+                            </a>
+                        </div>
+                        <div class="social__item">
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="url(#clipPath_2)">
+	<defs>
+		<clipPath id="clipPath_2">
+			<rect width="24.000000" height="24.000000" x="-0.000031" y="0.000000" rx="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_3">
+			<rect width="10.064516" height="8.516129" x="6.967743" y="7.742188" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Frame 1734" width="24.000000" height="24.000000" x="-0.000031" y="0.000000" rx="12.000000" fill="rgb(56,167,222)" />
+	<g id="Frame 1733" customFrame="url(#clipPath_3)">
+		<rect id="Frame 1733" width="10.064516" height="8.516129" x="6.967743" y="7.742188" />
+		<path id="twi_red copy" d="M6.96774 15.2923C7.8816 15.9028 8.96656 16.2583 10.133 16.2583C13.9314 16.2583 16.0082 12.9817 16.0082 10.1405C16.0082 10.0474 16.0062 9.95532 16.0022 9.86324C16.4057 9.55985 16.756 9.18141 17.0323 8.75028C16.6624 8.92167 16.2643 9.03664 15.8467 9.08774C16.2729 8.8232 16.5995 8.40059 16.7545 7.8992C16.3554 8.14511 15.9131 8.32395 15.4431 8.42028C15.0667 8.00299 14.5297 7.74219 13.9359 7.74219C12.7956 7.74219 11.8707 8.70398 11.8707 9.89091C11.8707 10.0602 11.8893 10.2236 11.9245 10.3811C10.2085 10.2917 8.68626 9.43583 7.66874 8.13499C7.4911 8.45328 7.38894 8.82161 7.38894 9.21601C7.38894 9.9617 7.75328 10.6201 8.30733 11.0055C7.96866 10.9953 7.65062 10.8979 7.37183 10.7367C7.37183 10.7457 7.37183 10.7548 7.37183 10.7638C7.37183 11.8049 8.0844 12.6746 9.02795 12.8721C8.85534 12.9216 8.67267 12.9471 8.48447 12.9471C8.35111 12.9471 8.22178 12.9344 8.09597 12.9088C8.35816 13.7636 9.12105 14.3853 10.0243 14.4018C9.31781 14.9788 8.42861 15.3215 7.4604 15.3215C7.29383 15.3215 7.12978 15.313 6.96774 15.2923Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+	</g>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social__item">
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="#000000">
+                                    <defs>
+                                        <clipPath id="clipPath_4">
+                                            <rect width="10.838710" height="10.838710" x="6.968353" y="6.193359" fill="rgb(255,255,255)" />
+                                        </clipPath>
+                                    </defs>
+                                    <g id="Group 3605">
+                                        <circle id="Ellipse 71" cx="11.9999695" cy="12" r="12" fill="rgb(0,119,183)" />
+                                        <g id="linkedin 1" clip-path="url(#clipPath_4)" customFrame="url(#clipPath_4)">
+                                            <rect id="linkedin 1" width="10.838710" height="10.838710" x="6.968353" y="6.193359" fill="rgb(255,255,255)" fill-opacity="0" />
+                                            <path id="Vector" d="M17.8036 17.0354L17.8036 17.0349L17.8063 17.0349L17.8063 13.0598C17.8063 11.1152 17.3877 9.61719 15.1143 9.61719C14.0214 9.61719 13.2879 10.2169 12.9885 10.7855L12.9569 10.7855L12.9569 9.79874L10.8014 9.79874L10.8014 17.0349L13.0459 17.0349L13.0459 13.4518C13.0459 12.5084 13.2247 11.5962 14.393 11.5962C15.5442 11.5962 15.5614 12.6728 15.5614 13.5123L15.5614 17.0354L17.8036 17.0354Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                            <path id="Vector" d="M7.1467 9.79883L9.39392 9.79883L9.39392 17.035L7.1467 17.035L7.1467 9.79883Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                            <path id="Vector" d="M8.2699 6.19336C7.55139 6.19336 6.96835 6.77639 6.96835 7.49491C6.96835 8.21342 7.55139 8.80865 8.2699 8.80865C8.98842 8.80865 9.57145 8.21342 9.57145 7.49491C9.571 6.77639 8.98797 6.19336 8.2699 6.19336L8.2699 6.19336Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social__item"> 
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="#000000">
+                                    <defs>
+                                        <clipPath id="clipPath_5">
+                                            <rect width="10.064516" height="10.064516" x="6.968109" y="6.967773" fill="rgb(255,255,255)" />
+                                        </clipPath>
+                                    </defs>
+                                    <g id="Group 3606">
+                                        <circle id="Ellipse 71" cx="11.9999695" cy="12" r="11.5" opacity="0.200000003" stroke="rgb(8,8,8)" stroke-width="1" />
+                                        <g id="linkedin 1" clip-path="url(#clipPath_5)" customFrame="url(#clipPath_5)">
+                                            <rect id="linkedin 1" width="10.064516" height="10.064516" x="6.968109" y="6.967773" />
+                                            <g id="Group">
+                                                <path id="Vector" d="M0 3.28462L0 2.18975C0 0.980384 0.980385 0 2.18975 0C3.39912 0 4.3795 0.980384 4.3795 2.18975L4.3795 3.28462M4.3795 5.47437L4.3795 7.66412C4.3795 8.87349 3.39912 9.85387 2.18975 9.85387C0.980385 9.85387 0 8.87349 0 7.66412L0 5.47437" fill-rule="evenodd" stroke="rgb(8,8,8)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" transform="matrix(0.707107,0.707107,-0.707107,0.707107,13.9333,6.96777)" />
+                                                <path id="Vector" d="M10.0603 13.9349L13.9312 10.064" fill-rule="evenodd" stroke="rgb(8,8,8)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+                                            </g>
+                                        </g>
+                                    </g>
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="info">
+            <div class="info__wrapper">
+                <div class="info__cover">
+                    <picture><source srcset="img/oneNews1.webp" type="image/webp"><img src="img/oneNews1.webp" alt=""></picture>
+                </div>
+                <div class="info__text">
+                    <div class="info__title">
+                        Donec et ipsum nec quam posuere maximus eu in erat. Duis laoreet finibus consectetur. 
+                    </div>
+                    <div class="info__subtitle">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vel gravida urna. Donec blandit sapien eu diam ullamcorper euismod. Nam tempus pellentesque ligula ut aliquam. Donec et ipsum nec quam posuere maximus eu in erat. Duis laoreet finibus consectetur. Nullam pulvinar ex sit amet leo gravida, sed mattis enim vehicula. Duis purus nisl, consectetur ut est non, placerat eleifend turpis. Duis auctor suscipit arcu. Aenean leo est, rutrum a eleifend eget, tempor nec urna. Proin finibus lobortis arcu dictum convallis. Ut fermentum eu magna vel laoreet. In lacus augue, malesuada id elit sit amet, varius imperdiet ex. Nullam blandit lobortis posuere:
+                    </div>  
+                    <div class="info__list">
+                        <ol>
+                            <li>
+                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                            </li>
+                            <li> Cras vel gravida urna. Donec blandit sapien eu diam ullamcorper euismod.</li>
+                            <li> Nam tempus pellentesque ligula ut aliquam. </li>
+                            <li>  Donec et ipsum nec quam posuere maximus eu in erat. </li>
+                            <li> Duis laoreet finibus consectetur. </li>
+
+                        </ol>
+                    </div>
+                    <div class="info__description">
+                        Aliquam iaculis ac urna at consequat. Pellentesque fermentum tellus eu nisi viverra gravida. Sed suscipit vestibulum accumsan. Sed ac magna id sem hendrerit convallis quis a magna. Mauris eget ornare est. Morbi metus justo, posuere vel semper semper, eleifend ut purus. Morbi cursus consequat nibh, a feugiat felis tempor vitae. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nam sodales orci nisl, in lacinia risus rhoncus a. Praesent consectetur egestas risus, id consectetur felis.
+                    </div>
+                    <div class="info__description info__description-hide">
+                        Ut arcu tortor, hendrerit eget sollicitudin sed, tincidunt a lectus. Cras gravida ultricies ante sit amet consectetur. Maecenas sed arcu tempor, posuere odio pharetra, faucibus risus. Etiam fermentum felis quis aliquet viverra. Mauris in odio nec mi pellentesque placerat. Praesent at metus in lacus posuere molestie. Aliquam consequat, neque eget congue feugiat, lectus leo condimentum lorem, scelerisque euismod nisi ipsum nec metus. Mauris semper felis venenatis eros interdum sollicitudin.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="post">
+            <div class="post__wrapper">
+                <div class="post__gallery">
+                    <picture><source srcset="img/oneNews2.webp" type="image/webp"><img src="img/oneNews2.webp" alt=""></picture>
+                    <div class="post__img">
+                        <picture><source srcset="img/oneNews3.webp" type="image/webp"><img src="img/oneNews3.webp" alt=""></picture>
+                        <picture><source srcset="img/oneNews4.webp" type="image/webp"><img src="img/oneNews4.webp" alt=""></picture>
+                    </div>
+                </div>
+                <div class="post__text">
+                    <div class="post__title">
+                        Duis laoreet finibus consectetur. 
+                    </div>
+                    <div class="post__subtitle">
+                        Duis laoreet finibus consectetur. Nullam pulvinar ex sit amet leo gravida, sed mattis enim vehicula. Duis purus nisl, consectetur ut est non, placerat eleifend turpis. Duis auctor suscipit arcu. Aenean leo est, rutrum a eleifend eget, tempor nec urna. Proin finibus lobortis arcu dictum convallis. Ut fermentum eu magna vel laoreet. In lacus augue, malesuada id elit sit amet, varius imperdiet ex. Nullam blandit lobortis posuere:
+                    </div>
+                    <div class="post__list">
+                             <ol>
+                                <li>
+                                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                                </li>
+                                <li> Cras vel gravida urna. Donec blandit sapien eu diam ullamcorper euismod.</li>
+                                <li> Nam tempus pellentesque ligula ut aliquam. </li>
+                                <li>  Donec et ipsum nec quam posuere maximus eu in erat. </li>
+    
+                            </ol>
+                    </div>
+                    <div class="post__description">
+                        Mauris eget ornare est. Morbi metus justo, posuere vel semper semper, eleifend ut purus. Morbi cursus consequat nibh, a feugiat felis tempor vitae. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nam sodales orci nisl, in lacinia risus rhoncus a. 
+                    </div>
+                     <div class="social">
+                    <div class="social__title">
+                        Share:
+                    </div>
+                    <div class="social__list">
+                        <div class="social__item">
+                            <a href="#"><svg viewBox="0 0 24.7742 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.774200" height="24.000000" fill="none" customFrame="url(#clipPath_0)">
+                                <defs>
+                                    <clipPath id="clipPath_0">
+                                        <rect width="24.774193" height="24.000000" x="0.000000" y="0.000000" rx="12.000000" fill="rgb(255,255,255)" />
+                                    </clipPath>
+                                    <clipPath id="clipPath_1">
+                                        <rect width="4.645161" height="8.516129" x="10.064575" y="7.742188" fill="rgb(255,255,255)" />
+                                    </clipPath>
+                                </defs>
+                                <rect id="Frame 1734" width="24.774193" height="24.000000" x="0.000000" y="0.000000" rx="12.000000" fill="rgb(63,92,149)" />
+                                <g id="Frame 1733" customFrame="url(#clipPath_1)">
+                                    <rect id="Frame 1733" width="4.645161" height="8.516129" x="10.064575" y="7.742188" />
+                                    <path id="Vector" d="M14.7097 7.80636L14.7097 9.1539L13.8713 9.1539C13.2063 9.1539 13.081 9.45641 13.081 9.88726L13.081 10.859L14.6615 10.859L14.4495 12.3715L13.081 12.3715L13.081 16.2583L11.4331 16.2583L11.4331 12.3715L10.0646 12.3715L10.0646 10.859L11.4331 10.859L11.4331 9.74059C11.4331 8.44805 12.2715 7.74219 13.4858 7.74219C14.064 7.74219 14.5652 7.77886 14.7097 7.80636Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                </g>
+                            </svg>
+                            </a>
+                        </div>
+                        <div class="social__item">
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="url(#clipPath_2)">
+	<defs>
+		<clipPath id="clipPath_2">
+			<rect width="24.000000" height="24.000000" x="-0.000031" y="0.000000" rx="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_3">
+			<rect width="10.064516" height="8.516129" x="6.967743" y="7.742188" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Frame 1734" width="24.000000" height="24.000000" x="-0.000031" y="0.000000" rx="12.000000" fill="rgb(56,167,222)" />
+	<g id="Frame 1733" customFrame="url(#clipPath_3)">
+		<rect id="Frame 1733" width="10.064516" height="8.516129" x="6.967743" y="7.742188" />
+		<path id="twi_red copy" d="M6.96774 15.2923C7.8816 15.9028 8.96656 16.2583 10.133 16.2583C13.9314 16.2583 16.0082 12.9817 16.0082 10.1405C16.0082 10.0474 16.0062 9.95532 16.0022 9.86324C16.4057 9.55985 16.756 9.18141 17.0323 8.75028C16.6624 8.92167 16.2643 9.03664 15.8467 9.08774C16.2729 8.8232 16.5995 8.40059 16.7545 7.8992C16.3554 8.14511 15.9131 8.32395 15.4431 8.42028C15.0667 8.00299 14.5297 7.74219 13.9359 7.74219C12.7956 7.74219 11.8707 8.70398 11.8707 9.89091C11.8707 10.0602 11.8893 10.2236 11.9245 10.3811C10.2085 10.2917 8.68626 9.43583 7.66874 8.13499C7.4911 8.45328 7.38894 8.82161 7.38894 9.21601C7.38894 9.9617 7.75328 10.6201 8.30733 11.0055C7.96866 10.9953 7.65062 10.8979 7.37183 10.7367C7.37183 10.7457 7.37183 10.7548 7.37183 10.7638C7.37183 11.8049 8.0844 12.6746 9.02795 12.8721C8.85534 12.9216 8.67267 12.9471 8.48447 12.9471C8.35111 12.9471 8.22178 12.9344 8.09597 12.9088C8.35816 13.7636 9.12105 14.3853 10.0243 14.4018C9.31781 14.9788 8.42861 15.3215 7.4604 15.3215C7.29383 15.3215 7.12978 15.313 6.96774 15.2923Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+	</g>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social__item">
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="#000000">
+                                    <defs>
+                                        <clipPath id="clipPath_4">
+                                            <rect width="10.838710" height="10.838710" x="6.968353" y="6.193359" fill="rgb(255,255,255)" />
+                                        </clipPath>
+                                    </defs>
+                                    <g id="Group 3605">
+                                        <circle id="Ellipse 71" cx="11.9999695" cy="12" r="12" fill="rgb(0,119,183)" />
+                                        <g id="linkedin 1" clip-path="url(#clipPath_4)" customFrame="url(#clipPath_4)">
+                                            <rect id="linkedin 1" width="10.838710" height="10.838710" x="6.968353" y="6.193359" fill="rgb(255,255,255)" fill-opacity="0" />
+                                            <path id="Vector" d="M17.8036 17.0354L17.8036 17.0349L17.8063 17.0349L17.8063 13.0598C17.8063 11.1152 17.3877 9.61719 15.1143 9.61719C14.0214 9.61719 13.2879 10.2169 12.9885 10.7855L12.9569 10.7855L12.9569 9.79874L10.8014 9.79874L10.8014 17.0349L13.0459 17.0349L13.0459 13.4518C13.0459 12.5084 13.2247 11.5962 14.393 11.5962C15.5442 11.5962 15.5614 12.6728 15.5614 13.5123L15.5614 17.0354L17.8036 17.0354Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                            <path id="Vector" d="M7.1467 9.79883L9.39392 9.79883L9.39392 17.035L7.1467 17.035L7.1467 9.79883Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                            <path id="Vector" d="M8.2699 6.19336C7.55139 6.19336 6.96835 6.77639 6.96835 7.49491C6.96835 8.21342 7.55139 8.80865 8.2699 8.80865C8.98842 8.80865 9.57145 8.21342 9.57145 7.49491C9.571 6.77639 8.98797 6.19336 8.2699 6.19336L8.2699 6.19336Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social__item"> 
+                            <a href="">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none" customFrame="#000000">
+                                    <defs>
+                                        <clipPath id="clipPath_5">
+                                            <rect width="10.064516" height="10.064516" x="6.968109" y="6.967773" fill="rgb(255,255,255)" />
+                                        </clipPath>
+                                    </defs>
+                                    <g id="Group 3606">
+                                        <circle id="Ellipse 71" cx="11.9999695" cy="12" r="11.5" opacity="0.200000003" stroke="rgb(8,8,8)" stroke-width="1" />
+                                        <g id="linkedin 1" clip-path="url(#clipPath_5)" customFrame="url(#clipPath_5)">
+                                            <rect id="linkedin 1" width="10.064516" height="10.064516" x="6.968109" y="6.967773" />
+                                            <g id="Group">
+                                                <path id="Vector" d="M0 3.28462L0 2.18975C0 0.980384 0.980385 0 2.18975 0C3.39912 0 4.3795 0.980384 4.3795 2.18975L4.3795 3.28462M4.3795 5.47437L4.3795 7.66412C4.3795 8.87349 3.39912 9.85387 2.18975 9.85387C0.980385 9.85387 0 8.87349 0 7.66412L0 5.47437" fill-rule="evenodd" stroke="rgb(8,8,8)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" transform="matrix(0.707107,0.707107,-0.707107,0.707107,13.9333,6.96777)" />
+                                                <path id="Vector" d="M10.0603 13.9349L13.9312 10.064" fill-rule="evenodd" stroke="rgb(8,8,8)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" />
+                                            </g>
+                                        </g>
+                                    </g>
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                    </div>
+                    
+
+                </div>
+                <div class="post__line"></div>
+            </div>
+        </section>
+       <section class="news ">
+        <div class="news__wrapper news-slider" >
+            <div class="news__title">
+                Our latest news
+            </div>
+            <div class="news__slider swiper-wrapper">
+                
+                    <div class="news__slide slide swiper-slide">
+                        <picture><source srcset="img/news_slide1.webp" type="image/webp"><img src="img/news_slide1.webp" alt=""></picture>
+                        <div class="slide__title">
+                            Antrax IT - Italian factory for the production of radiators
+                        </div>
+                        <div class="slide__date">01 January 2019</div>
+                    </div>
+                    <div class="news__slide slide swiper-slide">
+                        <picture><source srcset="img/news_slide2.webp" type="image/webp"><img src="img/news_slide2.webp" alt=""></picture>
+                        <div class="slide__title">
+                            Antrax IT - Italian factory for the production of radiators
+                        </div>
+                        <div class="slide__date">01 January 2019</div>
+                    </div>
+                    <div class="news__slide slide swiper-slide">
+                        <picture><source srcset="img/news_slide3.webp" type="image/webp"><img src="img/news_slide3.webp" alt=""></picture>
+                        <div class="slide__title">
+                            Antrax IT - Italian factory for the production of radiators
+                        </div>
+                        <div class="slide__date">01 January 2019</div>
+                    </div>
+                    <div class="news__slide slide swiper-slide">
+                        <picture><source srcset="img/news_slide4.webp" type="image/webp"><img src="img/news_slide4.webp" alt=""></picture>
+                        <div class="slide__title">
+                            Antrax IT - Italian factory for the production of radiators
+                        </div>
+                        <div class="slide__date">01 January 2019</div>
+                    </div>
+                    <div class="news__slide slide swiper-slide">
+                        <picture><source srcset="img/news_slide1.webp" type="image/webp"><img src="img/news_slide1.webp" alt=""></picture>
+                        <div class="slide__title">
+                            Antrax IT - Italian factory for the production of radiators
+                        </div>
+                        <div class="slide__date">01 January 2019</div>
+                    </div>
+                  
+            </div>
+        </div>
+        
+    <footer class="under under-black">
+        <div class="under-left">
+            © Copyright 2018. All rights reserved
+        </div>
+        <div class="under-right">
+            <div class="under-title">Made with love in</div>
+            <div class="under-list">
+                <span>The First</span>
+                <span>The Last.</span>
+            </div>
+        </div>
+    </footer>
+
+       </section>
+       
+    </main>
+    <script src="./js/script.min.js?_v=20251005175441"></script>
+</body>
+</html>
