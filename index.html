@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
 <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
-<!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&_v=20251005175441" rel="stylesheet"> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&_v=20251007204733" rel="stylesheet"> -->
 <!-- <link rel="preload" as="image" href="@@imagePreload" fetchpriority="high"> -->
 
-   <link rel="preload" href="css/style.min.css?_v=20251005175441" as="style" onload="this.onload=null;this.rel='stylesheet'">
+   <link rel="preload" href="css/style.min.css?_v=20251007204733" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript>
-       <link  rel="stylesheet" href="css/style.min.css?_v=20251005175441">
+       <link  rel="stylesheet" href="css/style.min.css?_v=20251007204733">
    </noscript>
 
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251005175441" as="style" onload="this.onload=null;this.rel='stylesheet'">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007204733" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251005175441">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007204733">
 </noscript>
 
     <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
@@ -87,6 +87,7 @@
         <a href="about.html" class="menu__item">About us</a>
         <a href="news.html" class="menu__item">Blog</a>
         <a href="contact.html" class="menu__item">Contacts</a>
+        
     </nav>
     <div class="header__last">
         <div class="header__language">
@@ -211,10 +212,13 @@
                     
                     </div>
                     <div class="pop-up__btn">
-                        <input id="file" type="file" name="file">
-                        <div class="pop-up__more">
-                            <p>Attach your file</p>
-                            <span>File size not more than 10 MB</span>
+                        <div style="display: flex;">
+                            <label for="file" class="file-label">+</label>
+                           <input id="file" type="file" name="file">
+                           <div class="pop-up__more">
+                               <p>Attach your file</p>
+                               <span>File size not more than 10 MB</span>
+                           </div>
                         </div>
                         <button type="submit" id="submit">Send Request</button>
                     </div>
@@ -373,22 +377,46 @@
                     <span>Be</span>
                 </div>
                 <div class="menu__country">
-                   <button class="menu__country-btn">
-                    <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="10.000000" height="10.000000" fill="none">
-                        <rect id="maps-and-flags" width="10.000000" height="10.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
-                        <g id="Group">
-                            <g id="Group">
-                                <path id="Vector" d="M5.00053 0C3.00355 0 1.37891 1.62465 1.37891 3.6216C1.37891 6.09988 4.6199 9.73814 4.75789 9.89182C4.8875 10.0362 5.11379 10.0359 5.24316 9.89182C5.38115 9.73814 8.62215 6.09988 8.62215 3.6216C8.62211 1.62465 6.99748 0 5.00053 0ZM5.00053 5.44373C3.9958 5.44373 3.17842 4.62633 3.17842 3.6216C3.17842 2.61688 3.99582 1.79949 5.00053 1.79949C6.00523 1.79949 6.82262 2.61689 6.82262 3.62162C6.82262 4.62635 6.00523 5.44373 5.00053 5.44373Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
-                            </g>
-                        </g>
-                    </svg>
-                    <span>Berlin</span>
-                    <svg viewBox="0 0 7.99023 4.98486" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="7.990234" height="4.984863" fill="none" customFrame="#000000">
-                        <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill="rgb(215.985,215.985,215.985)" fill-opacity="0" fill-rule="nonzero" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
-                        <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill-rule="nonzero" stroke="rgb(255,255,255)" stroke-width="1.39999998" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
-                    </svg>
-    
-                   </button>
+                
+     
+                <div class="filter">
+                    <input type="checkbox" id="city-list" class="filter__checkbox">
+
+                    <label for="city-list" class="filter__select">
+                       
+                            <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="10.000000" height="10.000000" fill="none">
+                                    <rect id="maps-and-flags" width="10.000000" height="10.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+                                    <g id="Group">
+                                        <g id="Group">
+                                            <path id="Vector" d="M5.00053 0C3.00355 0 1.37891 1.62465 1.37891 3.6216C1.37891 6.09988 4.6199 9.73814 4.75789 9.89182C4.8875 10.0362 5.11379 10.0359 5.24316 9.89182C5.38115 9.73814 8.62215 6.09988 8.62215 3.6216C8.62211 1.62465 6.99748 0 5.00053 0ZM5.00053 5.44373C3.9958 5.44373 3.17842 4.62633 3.17842 3.6216C3.17842 2.61688 3.99582 1.79949 5.00053 1.79949C6.00523 1.79949 6.82262 2.61689 6.82262 3.62162C6.82262 4.62635 6.00523 5.44373 5.00053 5.44373Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+                                        </g>
+                                    </g>
+                            </svg>
+                            <span class="city-list__checked">
+                            Berlin
+                            </span>
+                            <svg viewBox="0 0 7.99023 4.98486" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="7.990234" height="4.984863" fill="none" customFrame="#000000">
+                                <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill="rgb(215.985,215.985,215.985)" fill-opacity="0" fill-rule="nonzero" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
+                                <path id="Path 3 Copy 2.2" d="M0 0L3.5 3.5L0 7" fill-rule="nonzero" stroke="rgb(255,255,255)" stroke-width="1.39999998" transform="matrix(6.12323e-17,1,-1,6.12323e-17,7.49512,0.494873)" />
+                            </svg>
+                       
+                    </label>
+
+                    <div class="city-list__items">
+                        <p>
+                            <input type="radio" name="city" id="city1" value="Berlin" checked>
+                            <label for="city1">Berlin</label>
+                        </p>
+                        <p>
+                            <input type="radio" name="city" id="city2" value="London">
+                            <label for="city2">London</label>
+                        </p>
+                        <p>
+                            <input type="radio" name="city" id="city3" value="Kyiv">
+                            <label for="city3">Kyiv</label>
+                        </p>
+                    </div>
+                    </div>
                 </div>
                 <div class="menu__contacts">
                     <a href="tel:+380935705222">+380983527547</a>
@@ -802,7 +830,7 @@
     </footer>
 
 </section>
-<script type="module" src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20251005175441"></script>
-    <script type="module"  src="./js/script.min.js?_v=20251005175441"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20251007204733"></script>
+    <script type="module"  src="./js/script.min.js?_v=20251007204733"></script>
 </body>
 </html>
