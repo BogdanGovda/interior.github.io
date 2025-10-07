@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
 <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
-<!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&_v=20251007204733" rel="stylesheet"> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&_v=20251007215743" rel="stylesheet"> -->
 <!-- <link rel="preload" as="image" href="@@imagePreload" fetchpriority="high"> -->
 
-   <link rel="preload" href="css/aboutUs.min.css?_v=20251007204733" as="style" onload="this.onload=null;this.rel='stylesheet'">
+   <link rel="preload" href="css/aboutUs.min.css?_v=20251007215743" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript>
-       <link  rel="stylesheet" href="css/aboutUs.min.css?_v=20251007204733">
+       <link  rel="stylesheet" href="css/aboutUs.min.css?_v=20251007215743">
    </noscript>
 
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007204733" as="style" onload="this.onload=null;this.rel='stylesheet'">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007215743" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007204733">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20251007215743">
 </noscript>
 
     <link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
@@ -263,7 +263,7 @@
                         The basic philosophy of our studio is to create individual, aesthetically stunning solutions for our customers by lightning-fast development of projects employing unique styles and architecture. 
                     </div>
                     <div class="info-slider__line">
-                        <svg viewBox="0 0 4.79541 8.53027" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4.795410" height="8.530273" fill="none" customFrame="#000000">
+                        <!-- <svg viewBox="0 0 4.79541 8.53027" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4.795410" height="8.530273" fill="none" customFrame="#000000">
                             <path id="Path 3 Copy 2" d="M0 0L4 4L0 8" fill="rgb(215.985,215.985,215.985)" fill-opacity="0" fill-rule="nonzero" transform="matrix(-1,-1.22465e-16,1.22465e-16,-1,4.53027,8.26514)" />
                             <path id="Path 3 Copy 2" d="M0 0L4 4L0 8" fill-rule="nonzero" stroke="rgb(255,255,255)" stroke-width="0.75" transform="matrix(-1,-1.22465e-16,1.22465e-16,-1,4.53027,8.26514)" />
                         </svg>
@@ -273,10 +273,21 @@
                         <svg viewBox="0 0 4.79541 8.53027" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4.795410" height="8.530273" fill="none" customFrame="#000000">
                             <path id="Path 3 Copy 2.1" d="M0.265137 0.265137L4.26514 4.26514L0.265137 8.26514" fill="rgb(215.985,215.985,215.985)" fill-opacity="0" fill-rule="nonzero" />
                             <path id="Path 3 Copy 2.1" d="M0.265137 0.265137L4.26514 4.26514L0.265137 8.26514" fill-rule="nonzero" stroke="rgb(255,255,255)" stroke-width="0.75" />
+                        </svg> -->
+                        <svg class="info-slider__prev" viewBox="0 0 4.79541 8.53027" xmlns="http://www.w3.org/2000/svg" width="4.8" height="8.5">
+                        <path d="M0 0L4 4L0 8" stroke="white" stroke-width="0.75" transform="matrix(-1,0,0,-1,4.53,8.27)" />
+                        </svg>
+
+                        <span class="info-slider__current">01</span>
+                        <span class="info-slider__divider"></span>
+                        <span class="info-slider__total">04</span>
+
+                        <svg class="info-slider__next" viewBox="0 0 4.79541 8.53027" xmlns="http://www.w3.org/2000/svg" width="4.8" height="8.5">
+                        <path d="M0.27 0.27L4.27 4.27L0.27 8.27" stroke="white" stroke-width="0.75" />
                         </svg>
                     </div>
                 </div>
-                <div class="info-slider__slider about-slider">
+                <div class="info-slider__slider swiper-aboutUs about-slider">
                     <div class="info-slider__slider-wrapper swiper-wrapper">
                         <div class="info-slider__item swiper-slide">
                             <picture><source srcset="img/aboutUs-slide1.webp" type="image/webp"><img src="img/aboutUs-slide1.webp" alt=""></picture>
@@ -507,6 +518,7 @@ cooperate
     </footer>
 
     </main>
-    <script src="./js/script.min.js?_v=20251007204733"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20251007215743"></script>
+    <script type="module"  src="./js/script.min.js?_v=20251007215743"></script>
 </body>
 </html>
